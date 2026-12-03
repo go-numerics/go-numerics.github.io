@@ -2,7 +2,7 @@ module github.com/go-numerics/go-numerics.github.io/playground/rubycheck
 
 go 1.27.4
 
-require github.com/go-embedded-ruby/ruby v0.8.5
+require github.com/go-embedded-ruby/ruby v0.10.0
 
 require (
 	filippo.io/age v1.3.2 // indirect
@@ -223,7 +223,7 @@ require (
 	github.com/go-ruby-pagy/pagy v0.0.0-20261025191701-053fcd4aa5cc // indirect
 	github.com/go-ruby-paper-trail/paper-trail v0.0.0-20261025191706-ca25fcaea25a // indirect
 	github.com/go-ruby-parquet/parquet v0.0.0-20261025191711-6e7a95f7a303 // indirect
-	github.com/go-ruby-parser/parser v0.13.1 // indirect
+	github.com/go-ruby-parser/parser v0.14.0 // indirect
 	github.com/go-ruby-pathname/pathname v0.0.0-20261025180827-dbeb0072806a // indirect
 	github.com/go-ruby-pg/pg v0.0.0-20261025191721-f5e310f52c5f // indirect
 	github.com/go-ruby-prawn/prawn v0.0.0-20261028113423-d440480b5471 // indirect
