@@ -15,8 +15,8 @@ github.com/go-images/images v0.3.0 h1:uj0bNC9HTvMZF4HvHf5XNVlXYB6zAr8uAdbieTMzuv
 github.com/go-images/images v0.3.0/go.mod h1:ep6TePdcpU6ESk2yHuapG9ybfznNsxgHOFOeRKsinZ8=
 github.com/go-ndarray/ndarray v0.47.0 h1:Vn71wPK+t3y2a6sY6fn+AMyyvlWevUIGvGpBUNzGDFk=
 github.com/go-ndarray/ndarray v0.47.0/go.mod h1:UzXTCjZhxaqvoGdTb3tuXBmn3f+bWY3ISLcvbmOrqbM=
-github.com/go-numerics/integrate v0.5.1 h1:HLfifx2iGRaSL99duOHsomF81f7S4gJ1vigAqRCt+Cs=
-github.com/go-numerics/integrate v0.5.1/go.mod h1:+Ki4NDOwlsO1Dp6ehDqR55phZHNYc8+A8lAym4N9oNA=
+github.com/go-numerics/integrate v0.5.2 h1:tOIh1tcfTD0SWcsfys7Aj6ddCziGCYi5vBxRFLFJB5k=
+github.com/go-numerics/integrate v0.5.2/go.mod h1:+Ki4NDOwlsO1Dp6ehDqR55phZHNYc8+A8lAym4N9oNA=
 github.com/go-numerics/optimize v0.16.1 h1:TPWDt1Bg1sh2beasfRwQuyTCbp0E0DKJ9W2IE3y8Oh0=
 github.com/go-numerics/optimize v0.16.1/go.mod h1:1b4w9cvXIawVwC/0lxyKFDYjlsQWvGuM2KmOrp5GwvM=
 github.com/go-numerics/special v0.23.1 h1:KfW60Zd98XJ4kWv4soxG8RX4YN3ztlKXXFL6Wb7kb6k=
@@ -45,8 +45,8 @@ github.com/go-widgets/painter v0.22.0 h1:/W6/j34gwqYXYzkS8H98gVYKZ3MsZOb25on1LHx
 github.com/go-widgets/painter v0.22.0/go.mod h1:uwNd4vsDklrWHtRaq+/Y65/qlw6FWfhXtlWvke1fulw=
 github.com/go-widgets/textinput v0.1.0 h1:ifx1RjbPIWtlokoBLV1ZwlH+0CeixoMbswlqhNvYNmw=
 github.com/go-widgets/textinput v0.1.0/go.mod h1:Y/k3PDtUEMQ/4psCVKdmUStNWa/EsVAMcCKG2lEtQ5c=
-github.com/go-widgets/toolkit v0.418.0 h1:yDmhAu5F/tvNVZwSlGP+OwilrLC+sbiimjdCu8VsfU4=
-github.com/go-widgets/toolkit v0.418.0/go.mod h1:Pckzf+rZ/3j196NtA6GatdfPEve3711ym/2JtQjLY8k=
+github.com/go-widgets/toolkit v0.419.0 h1:WFuz73d1uFpqKRdYvgvu2OwaVvLAgueeVcBR9oazU5k=
+github.com/go-widgets/toolkit v0.419.0/go.mod h1:Pckzf+rZ/3j196NtA6GatdfPEve3711ym/2JtQjLY8k=
 github.com/go-widgets/vcs v0.1.0 h1:1pZQygSsKBWZepAgsTdqh1bwHBjPwaLM4p7bAAONGnk=
 github.com/go-widgets/vcs v0.1.0/go.mod h1:c2SbtsVVLJUJAf/vOeMKkFWZRFyMAeDrY8rfyUyIevs=
 github.com/google/go-cmp v0.5.5/go.mod h1:v8dTdLbMG2kIc/vJvl+f65V22dbkXbowE6jgT/gNBxE=
