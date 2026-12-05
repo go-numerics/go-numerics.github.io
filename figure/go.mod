@@ -3,8 +3,8 @@ module github.com/go-numerics/go-numerics.github.io/figure
 go 1.27.4
 
 require (
-	github.com/chromedp/chromedp v0.24.3
-	github.com/go-numerics/integrate v0.5.1
+	github.com/chromedp/chromedp v0.24.4
+	github.com/go-numerics/integrate v0.5.2
 	github.com/go-plot/plot v0.3.1
 )
 
