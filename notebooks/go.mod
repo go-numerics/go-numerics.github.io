@@ -2,7 +2,7 @@ module github.com/go-numerics/go-numerics.github.io/notebooks
 
 go 1.27.4
 
-require github.com/go-notebook/playground v0.27.0
+require github.com/go-notebook/playground v0.27.1
 
 require (
 	filippo.io/age v1.3.2 // indirect
@@ -83,7 +83,7 @@ require (
 	github.com/go-datetime/dates v0.2.0 // indirect
 	github.com/go-embedded-c/c v0.2.1 // indirect
 	github.com/go-embedded-fortran/fortran v0.31.0 // indirect
-	github.com/go-embedded-julia/julia v0.28.0 // indirect
+	github.com/go-embedded-julia/julia v0.29.0 // indirect
 	github.com/go-embedded-r/r v0.22.0 // indirect
 	github.com/go-embedded-r/tre v0.1.3 // indirect
 	github.com/go-embedded-ruby/ruby v0.8.5 // indirect
@@ -109,7 +109,7 @@ require (
 	github.com/go-mustache/mustache v0.1.0 // indirect
 	github.com/go-ndarray/ndarray v0.44.0 // indirect
 	github.com/go-nokogiri/nokogiri v0.1.0 // indirect
-	github.com/go-notebook/notebook v0.27.0 // indirect
+	github.com/go-notebook/notebook v0.27.1 // indirect
 	github.com/go-numerics/integrate v0.2.0 // indirect
 	github.com/go-numerics/optimize v0.6.0 // indirect
 	github.com/go-numerics/special v0.5.3 // indirect
