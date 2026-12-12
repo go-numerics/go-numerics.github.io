@@ -17,8 +17,8 @@ github.com/go-ndarray/ndarray v0.47.0 h1:Vn71wPK+t3y2a6sY6fn+AMyyvlWevUIGvGpBUNz
 github.com/go-ndarray/ndarray v0.47.0/go.mod h1:UzXTCjZhxaqvoGdTb3tuXBmn3f+bWY3ISLcvbmOrqbM=
 github.com/go-numerics/integrate v0.5.4 h1:fs1rdI9Hz3VFWPCzn2aWwp47eSc0egD7CovFrbTXBcM=
 github.com/go-numerics/integrate v0.5.4/go.mod h1:+Ki4NDOwlsO1Dp6ehDqR55phZHNYc8+A8lAym4N9oNA=
-github.com/go-numerics/optimize v0.16.1 h1:TPWDt1Bg1sh2beasfRwQuyTCbp0E0DKJ9W2IE3y8Oh0=
-github.com/go-numerics/optimize v0.16.1/go.mod h1:1b4w9cvXIawVwC/0lxyKFDYjlsQWvGuM2KmOrp5GwvM=
+github.com/go-numerics/optimize v0.16.2 h1:LPisFj5TU6GYI3XsCxfJbkzDr/WVbdsUS7DUxAxHAmA=
+github.com/go-numerics/optimize v0.16.2/go.mod h1:1b4w9cvXIawVwC/0lxyKFDYjlsQWvGuM2KmOrp5GwvM=
 github.com/go-numerics/special v0.23.1 h1:KfW60Zd98XJ4kWv4soxG8RX4YN3ztlKXXFL6Wb7kb6k=
 github.com/go-numerics/special v0.23.1/go.mod h1:P8PzeWPXgcceozc0BhS+rauVmn6bwXQIJF3du6Yq9PQ=
 github.com/go-opentype/fonts v0.14.0 h1:WHw7k9gkHT1pu9B2yyvd0FWyQqn/4NKFQoKhvMYt3Mo=

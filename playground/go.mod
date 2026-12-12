@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/go-ndarray/ndarray v0.47.0
 	github.com/go-numerics/integrate v0.5.4
-	github.com/go-numerics/optimize v0.16.1
+	github.com/go-numerics/optimize v0.16.2
 	github.com/go-numerics/special v0.23.1
 	github.com/go-widgets/mvvm v0.15.0
 	github.com/go-widgets/mvvmtk v0.16.0
