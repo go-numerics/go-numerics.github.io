@@ -2,7 +2,7 @@ module github.com/go-numerics/go-numerics.github.io/playground/rubycheck
 
 go 1.27.4
 
-require github.com/go-embedded-ruby/ruby v0.10.0
+require github.com/go-embedded-ruby/ruby v0.10.3
 
 require (
 	filippo.io/age v1.3.2 // indirect
