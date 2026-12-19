@@ -10,7 +10,7 @@ require (
 	github.com/go-widgets/mvvm v0.15.0
 	github.com/go-widgets/mvvmtk v0.16.0
 	github.com/go-widgets/painter v0.22.0
-	github.com/go-widgets/toolkit v0.433.1
+	github.com/go-widgets/toolkit v0.437.0
 )
 
 require (
